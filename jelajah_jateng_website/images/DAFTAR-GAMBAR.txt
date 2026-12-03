@@ -1,0 +1,20 @@
+SIMPAN GAMBAR DI FOLDER INI DENGAN NAMA BERIKUT:
+borobudur.jpg
+kota-lama.jpg
+dieng.jpg
+karimunjawa.jpg
+budaya-jateng.jpg
+keraton-solo.jpg
+balekambang.jpg
+mangkunegaran.jpg
+lawang-sewu.jpg
+sam-poo-kong.jpg
+grojogan-sewu.jpg
+posong.jpg
+umbul-ponggok.jpg
+pantai-menganti.jpg
+borobudur-hero.jpg
+wisata-kota-hero.jpg
+wisata-alam-hero.jpg
+
+Pilih gambar yang sesuai dengan nama tempat, gunakan gambar milik sendiri atau bebas hak cipta.
